@@ -30,7 +30,7 @@ This plugin is a set of instructions for Claude. It runs no code of its own, ins
 
 - **Reads.** Your connected email, chat, file storage and spreadsheets, your store admin if you give Claude browser access, and the folders on your computer you choose to share, read-only. It asks before searching email or your store for systems, cancellations or fake site reports.
 - **Searches the web.** Vendors' public security pages, certificate logs (crt.sh), urlscan.io, ad libraries and search engines, using your brand and vendor names. Your files and personal data are not sent in these searches.
-- **Creates, only after you say yes.** The security workbook, rows in it, a security channel if you ask for one, and email drafts. The one exception is the private sweep checklist, which goes in the person's own drive.
+- **Creates, only after you say yes.** The security workbook, rows in it, a security channel if you ask for one, and email drafts. The one exception is the private sweep checklist, which goes in the person's own drive. You share the workbook with your company yourself.
 - **Never.** It never sends an email, submits a report form, deletes, archives, uninstalls, changes anyone's access or changes sharing. You do those yourself. It never repeats a password, key or customer's personal details back to you. It describes them instead.
 - **Keeps nothing.** Anything it finds stays in your own accounts. The shared workbook only ever holds statuses, system names and vendor facts, never where sensitive data sits.
 
@@ -40,7 +40,7 @@ This plugin is a set of instructions for Claude. It runs no code of its own, ins
 2. Connect the systems your business runs on, such as Gmail, Google Drive, Google Sheets and Slack. Outlook, Teams, OneDrive and SharePoint work too. Nothing is required, but the more Claude can see, the more it finds.
 3. Ask Claude to "set up our security workbook" if you're the security lead, or "run the sensitive data sweep" for your own accounts. The first time, Claude asks a few questions about your business, such as your email domain, password manager, security contact and official website domains.
 
-If you're sharing the plugin with your team, you can fill in those company details at the top of `skills/ecommerce-security-lockdown/SKILL.md` so nobody is asked.
+If you install from a copy of this repo rather than the directory, you can fill in those company details at the top of `skills/ecommerce-security-lockdown/SKILL.md` so nobody on your team is asked.
 
 ## Good to know
 
