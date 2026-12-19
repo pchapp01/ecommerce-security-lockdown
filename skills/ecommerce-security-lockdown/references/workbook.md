@@ -15,7 +15,7 @@ Ask these together, in one message.
 - Whether to trawl for every system the business uses now (Part 2) to fill the Systems tab, or start with it empty.
 - Whether they have a security channel. If not, see "Set up a security channel" below.
 
-Then confirm you'll create "[Company] security workbook" in their own Drive and share it with the company domain only. Build it once they say yes.
+Then confirm you'll create "[Company] security workbook" in their own Drive. Build it once they say yes. You don't change its sharing. Once it's built, tell them to share it with the company domain only (in Google Sheets, Share, then General access, then their company), never as "anyone with the link".
 
 ## Set up a security channel
 If they don't have one, suggest it before building the workbook.
@@ -37,7 +37,7 @@ If they don't have one, suggest it before building the workbook.
   5. Bringing on a new app, agency or contractor? Add it to the New partners tab first.
   6. Spotted a fake website, ad or profile? Post it in the security channel and add it to the Fake sites tab.
   7. Think we've been hacked? Tell the security contact straight away.
-- Progress by team. Columns Team (linked to its tab) | Lead | Team actions done | Systems checked | People swept | High risk systems. Every cell after Lead is a formula counting from that team's tab, e.g. `=COUNTIF(Marketing!E12:E30,"Done")&" of "&COUNTA(Marketing!B12:B30)`. Work out the exact ranges from how you laid out each tab, and check every formula returns a number, not an error. Nobody fills this table in by hand.
+- Progress by team. Columns Team (linked to its tab) | Lead | Team actions done | Systems checked | People swept | High risk systems. Every cell after Lead is a formula counting from that team's tab, e.g. `=COUNTIF(Marketing!E12:E30,"Done")&" of "&COUNTA(Marketing!B12:B30)`. Work out the exact ranges from how you laid out each tab, and check every formula returns a value, not an error. Nobody fills this table in by hand.
 - Risk key
   - High. Holds customer data at scale, can move money, or controls company logins or the website.
   - Medium. Holds business data, can spend ad money, or can post publicly as the brand.
@@ -100,6 +100,7 @@ Columns Domain or profile | Found how | Date found | Status (Live, Geo-blocked, 
 
 ## After building
 - Give the link and a short list of what's in it.
+- Remind them to share it with the company domain only, as above.
 - Suggest the lead posts the link in the security channel with one line asking each team to start on their tab.
 - Remind them the workbook only ever holds statuses, system names and vendor facts, never where sensitive data sits.
 - If they said yes to the trawl, move on to Part 2.

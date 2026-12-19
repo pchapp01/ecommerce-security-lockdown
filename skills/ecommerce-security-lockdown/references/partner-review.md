@@ -13,8 +13,8 @@ Ask whether they want you to trawl for every system the business uses, or only r
 Use whichever of these you can reach. Note where each system came from.
 - The workbook's Systems and Access tabs, or any access register they point you to.
 - Email. Search the last 12 months for invoices, receipts, renewals, trial and welcome emails, e.g. invoice, receipt, subscription, renewal, "your plan", "welcome to", "verify your email", "new sign-in". Group by sending company. Leave out personal purchases and suppliers of physical goods.
-- The store admin. On Shopify, installed apps are under Settings, then Apps, and each app's page shows what store data it can access. Read it with a browser tool if you have one. Otherwise ask them to paste or screenshot the list. Don't rely on the store connector for this, since it may not list other apps' access.
-- Google Workspace. Third-party apps connected to company accounts are in the Admin console under Security, then API controls, then App access control. Only admins can see it, so ask the admin for the list if you can't reach it.
+- The store admin. On Shopify, installed apps are under Settings, then Apps and sales channels, and each app's page shows what store data it can access. Read it with a browser tool if you have one. Otherwise ask them to paste or screenshot the list. Don't rely on the store connector for this, since it may not list other apps' access.
+- Google Workspace. Third-party apps connected to company accounts are in the Admin console under Security, then Access and data control, then API controls. Only admins can see it, so ask the admin for the list if you can't reach it.
 - Slack. Installed apps are on the workspace's Manage apps page. Ask an admin for the list if you can't reach it.
 - Agencies, freelancers and contractors with logins. Ask, and check the Access tab.
 
@@ -31,6 +31,8 @@ For each one, read the vendor's own public pages (trust centre, security page, p
 - Risk, using the workbook's risk key. Go up a level if the vendor has had a public breach in the last two years, publishes no security information, or has more access to customer data than it needs.
 
 If something isn't published, write "Not found". Don't guess, and don't count a marketing claim like "bank-grade security" as a certification.
+
+Only use pages on the vendor's own domain. Search results often include similarly named companies, staging sites and reseller pages. A hosting provider's certification (e.g. AWS, Google Cloud or Heroku being ISO 27001 certified) is not the vendor's own, so don't record it as the vendor's certification.
 
 ### Next steps
 Set Next step for each system.

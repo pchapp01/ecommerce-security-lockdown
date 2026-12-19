@@ -9,8 +9,8 @@ Fake copies of the store take customers' money and the brand's trust with it. An
 ## Find fakes
 Search the way a shopper in each market would.
 - Search engines. Try "[brand] sale", "[brand] outlet", "[brand] clearance", "[brand] official store", "[brand] [best-selling product] discount", "[brand] [country]" and "[brand] 70% off". Look for domains that aren't official, especially new ones ending in .shop, .store, .top, .online or .sale, or the brand name joined with words like outlet, sale or a city.
-- Certificate logs. Search crt.sh for the brand name (e.g. crt.sh/?q=%25brandname%25). New lookalike domains often show up here as soon as they get a security certificate.
-- Scan sites. Search urlscan.io for the brand name to see recent scans of lookalike pages.
+- Certificate logs. Search crt.sh for the brand name (e.g. crt.sh/?q=%25brandname%25). New lookalike domains often show up here as soon as they get a security certificate. Use the most distinctive form of the name, since a short common word can make the search fail with an error page. Wildcard searches can take 20 seconds or more, so wait before retrying. If it still fails, try combinations like brandsale, brandoutlet or brandofficial.
+- Scan sites. Search urlscan.io for recent scans of lookalike pages using its search syntax, e.g. page.domain:brandname* and page.title:brandname. A plain brand name search can return nothing, and the free version doesn't allow a wildcard at the start.
 - Ads. Check the Meta Ad Library and the Google Ads Transparency Center for ads using the brand name that don't come from the official accounts. Use a browser tool if you have one, otherwise give them the links to check.
 - Social. Look for Instagram, Facebook and TikTok profiles using the brand name or logo that aren't official.
 - Customer reports. With a yes, search the support inbox or helpdesk for words like fake, scam, "wrong website" and "never arrived" alongside a site that isn't official.
