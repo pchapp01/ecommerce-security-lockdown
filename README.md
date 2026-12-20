@@ -35,13 +35,9 @@ This plugin is a set of instructions for Claude. It runs no code of its own, add
 - **Keeps nothing.** Anything it finds stays in your own accounts. The shared workbook only ever holds statuses, system names and vendor facts, never where sensitive data sits.
 - **Your conversation holds what Claude read.** To find a password or customer export, Claude has to read it, so the text sits in your Claude conversation even though Claude never repeats it back. Once you've cleaned up, delete the conversation, and delete the private checklist and empty your drive's trash.
 
-## Getting started
+## How to use it
 
-1. Add the plugin to Claude.
-2. Connect the systems your business runs on, such as Gmail, Google Drive, Google Sheets and Slack. Outlook, Teams, OneDrive and SharePoint work too. Nothing is required, but the more Claude can see, the more it finds.
-3. Ask Claude to "set up our security workbook" if you're the security lead, or "run the sensitive data sweep" for your own accounts. The first time, Claude asks a few questions about your business, such as your email domain, password manager, security contact and official website domains.
-
-If you use a copy of this repo rather than the directory version, you can fill in those company details at the top of `skills/ecommerce-security-lockdown/SKILL.md` so nobody on your team is asked.
+Ask Claude in plain words, like the examples in the table above. Claude works best when it can see your email, chat and files, such as Gmail, Google Drive, Google Sheets, Slack, Outlook, Teams, OneDrive or SharePoint, but none of these are required. The first time, Claude asks a few questions about your business, such as your email domain, password manager, security contact and official website domains.
 
 ## Good to know
 
@@ -51,4 +47,4 @@ If you use a copy of this repo rather than the directory version, you can fill i
 
 ## Licence
 
-MIT. See `LICENSE`.
+MIT. See the LICENSE file.
