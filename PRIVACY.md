@@ -2,7 +2,7 @@
 
 Last updated 20 December 2026.
 
-This policy covers the ecommerce-security-lockdown plugin for Claude, published by Pete Chappell. The plugin is a set of instructions for Claude. It runs no code of its own, installs nothing, has no servers and declares no MCP servers. The publisher never receives, sees or stores any of your data.
+This policy covers the ecommerce-security-lockdown plugin for Claude, published by Pete Chappell. The plugin is a set of instructions for Claude. It runs no code of its own, adds no software, has no servers and declares no MCP servers. The publisher never receives, sees or stores any of your data.
 
 ## What the plugin reads
 
@@ -22,7 +22,7 @@ Only in your own accounts, and only after you say yes.
 - A private sweep checklist in the person's own drive. It describes each item and links to where it is, without repeating any password, number or customer detail.
 - Email drafts you have asked for, and a security channel if you ask for one.
 
-The plugin never sends an email, submits a form, deletes, archives, uninstalls, changes anyone's access or changes sharing.
+The plugin never sends an email, submits a form, deletes, archives, removes apps, changes anyone's access or changes sharing.
 
 ## What it sends outside your connected services
 
