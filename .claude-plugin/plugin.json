@@ -5,6 +5,19 @@
   "author": {
     "name": "Pete Chappell"
   },
+  "homepage": "https://github.com/pchapp01/ecommerce-security-lockdown",
+  "repository": "https://github.com/pchapp01/ecommerce-security-lockdown",
+  "documentationUrl": "https://github.com/pchapp01/ecommerce-security-lockdown#readme",
+  "supportUrl": "https://github.com/pchapp01/ecommerce-security-lockdown/issues",
+  "privacyPolicyUrl": "https://github.com/pchapp01/ecommerce-security-lockdown/blob/main/PRIVACY.md",
   "license": "MIT",
-  "keywords": ["security", "ecommerce", "shopify", "phishing", "data-protection", "fake-websites", "takedown"]
+  "keywords": [
+    "security",
+    "ecommerce",
+    "shopify",
+    "phishing",
+    "data-protection",
+    "fake-websites",
+    "takedown"
+  ]
 }
