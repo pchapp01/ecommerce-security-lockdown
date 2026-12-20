@@ -1,6 +1,6 @@
 {
   "name": "ecommerce-security-lockdown",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Helps an eCommerce team lock down its security. Sweeps each person's email, chat, files and computer for exposed passwords and customer data, sets up a team security workbook, reviews partner apps and offboarded vendors, and finds fake copies of your store with the steps to get them taken down.",
   "author": {
     "name": "Pete Chappell"
