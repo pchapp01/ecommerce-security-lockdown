@@ -51,6 +51,8 @@ If you found more than 5 items, also create a checklist sheet in their own perso
 
 In your reply, prompt them to add a row for anything else they know of that the sweep can't see, like logins in a notes app, texts or WhatsApp, personal email, Dropbox or a paper list. They describe it the way you do, e.g. "Dropbox login in Notes app", and never type the password, key or customer details into the sheet. If you found 5 or fewer items and didn't make a sheet, ask whether they'd like one before you finish.
 
+End by reminding them that this conversation now holds what you read during the sweep, so once they've cleaned up they should delete the conversation, delete the checklist and empty their drive's trash.
+
 Columns are Risk | Where (email, chat, drive or computer, with link where there is one) | What it is (no values) | Who can see it | Suggested action
 
 - High. Live logins or keys, customer data seen by more people than need it, anything open to outsiders.

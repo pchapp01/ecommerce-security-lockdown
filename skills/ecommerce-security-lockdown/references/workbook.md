@@ -51,9 +51,11 @@ Same sections and columns on every tab. Row numbers will differ where teams have
 - Title row "[DEPARTMENT] security actions" and one line on what to do.
 - Step 1 Team actions. Columns # | Action | What to do | Who | Status | Notes. Who is Everyone, Team lead or System owners, so every action has a clear owner. Add 3 blank highlighted rows at the end for the team to add their own.
 - Step 2 Systems your team owns. One row per system from the Systems tab where this team is the owner. Columns System | Owner | Access checked | Connected apps and keys checked | 2FA on for everyone | Risk | Status | Notes. Access checked means everyone listed still needs access, at the lowest level that works, and anyone who has left is removed. 2FA on for everyone means every user, not only the main login. Add 3 blank highlighted rows for systems that aren't listed yet.
-- Step 3 Sensitive data sweep. One row per person. Columns Name | Status | Date. People set their own row after running the sweep. Status and date only. No counts and no findings.
+- Step 3 Sensitive data sweep. One row per person, plus 2 blank highlighted rows for new starters, included in the Start here formula. Columns Name | Status | Date. People set their own row after running the sweep. Status and date only. No counts and no findings.
 
-Use a dropdown for every Status column (the status key) and checkboxes for the check columns. Colour statuses (Done green, In progress amber, Not started grey). Freeze the title rows.
+Use a dropdown for every Status column (the status key) and checkboxes for the check columns. Colour statuses (Done green, In progress amber, Not started grey) with "text is exactly" rules, not number rules, since a sheet converted from Excel can turn them into number rules that never match. Freeze the title rows.
+
+After building, set one Step 1 status to Done and check the Start here row changes, then set it back.
 
 Default Step 1 actions on every tab
 | Action | What to do | Who |
