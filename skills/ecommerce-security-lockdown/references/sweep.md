@@ -5,7 +5,7 @@ Find messages and files in the person's own accounts that hold sensitive data an
 ## Before you start
 - Follow "Connect the systems they use" in SKILL.md. The sweep needs their email, chat and file storage to be worth running, so if none of those are connected, stop and say so.
 - A spreadsheet tool builds the checklist sheet properly with a Status dropdown, colours and links. If there isn't one, make a plain version of the sheet in their drive.
-- Ask if they want their computer checked too. If you can reach folders on their computer, ask for read-only access to Downloads, Desktop and Documents only. If you can't, give them the manual checklist at the end.
+- Ask if they want their computer checked too. If you can reach folders on their computer, ask for read-only access to Desktop, Documents and the folder their browser saves files to, only. If you can't, give them the manual checklist at the end.
 
 ## Rules
 - Read only. Don't delete, move, archive, share, unshare, rename or send anything. They do the clean up themselves. The only exceptions are the checklist sheet described under Output and their own status row in the security workbook.
@@ -32,12 +32,12 @@ Find messages and files in the person's own accounts that hold sensitive data an
 - Limit drive searches to document types first: Google Docs, Sheets and Slides, PDFs, Word and Excel files, CSVs and images. A synced computer backup or code folder can hold hundreds of LICENSE, plist and config files that swamp a plain keyword search. Skip folders synced from a computer (for Google Drive, "Computers") and code or app folders, except to check the person's own scripts for keys as above.
 - Chat. Search the channels, private channels and DMs they can see for the same words, including their DM with themselves, which often holds saved notes. Also search files for csv and xlsx exports.
 - Email. Search inbox and sent mail for the same words, plus attachments with export, customers or orders in the name. Search attachment names too (in Gmail, filename:), for passport, licence, license, TFN, tax, payslip, bank, contract and ID, because the email text often doesn't mention what's attached. Single words like login and account number mostly return bills and alerts, so also search phrases that point to a real password, like "temporary password", "your password is", "password:" and "pw:", and leave out promotions and newsletters. Flag anything sent outside the company domain that holds customer or staff data, or a login, key or recovery code, including emails to their own personal address.
-- Local files, only with read-only access. List files in Downloads, Desktop and Documents with export, orders, customers, subscribers, passport, licence, payslip, password, recovery, backup or key in the name, plus csv, xlsx, .env and .pem files. Report name, folder and date. Open a file only to confirm it holds customer or personal data.
+- Local files, only with read-only access. List files in those folders with export, orders, customers, subscribers, passport, licence, payslip, password, recovery, backup or key in the name, plus csv and xlsx files, environment variable files and private key files. Report name, folder and date. Open a file only to confirm it holds customer or personal data.
 - Page through results until no new hits come up, or say where you stopped.
 
 ## Manual checklist
 Things Claude can't check. Give them this list to do themselves.
-- Downloads, Desktop and Documents, if you couldn't check them. Delete old exports and ID scans, then empty the Bin
+- Desktop, Documents and the browser's saved files folder, if you couldn't check them. Delete old exports and ID scans, then empty the Bin
 - Passwords saved in Chrome, Safari or Edge. Move them to the password manager, then delete them from the browser
 - Email forwarding and filters (in Gmail, Settings, then Forwarding and POP/IMAP, then Filters. In Outlook, Rules and Forwarding). Flag to the security contact any forwarding to an outside address they don't recognise
 - Devices signed in to their work account (for Google, google.com/devices). Sign out any they don't recognise and flag it to the security contact

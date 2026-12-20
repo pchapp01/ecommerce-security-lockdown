@@ -63,7 +63,7 @@ Default Step 1 actions on every tab
 | Complete the security training | Everyone does the team's security training. Anyone who doesn't pass gets a follow-up. | Everyone |
 | Join the security channel | Join the security channel and post anything suspicious you see, every time. Phishing emails, odd texts, fake sites, strange login alerts. | Everyone |
 | Run the sensitive data sweep | Ask Claude to "run the sensitive data sweep", clean up what it finds, then set your Step 3 status. | Everyone |
-| Update your laptop and phone | Install all software updates and restart. | Everyone |
+| Update your laptop and phone | Apply all software updates and restart. | Everyone |
 | Check your team's access | Check every row for your team on the Access tab. Remove anyone who's left and drop everyone else to the lowest level that works. | Team lead |
 | Review the systems your team owns | Work through every row in Step 2. | System owners |
 | Check offboarded systems deleted our data | Find your team's rows on the Offboarded systems tab and make sure each one has written confirmation. | Team lead |

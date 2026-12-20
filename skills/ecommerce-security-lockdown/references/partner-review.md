@@ -13,9 +13,9 @@ Ask whether they want you to trawl for every system the business uses, or only r
 Use whichever of these you can reach. Note where each system came from.
 - The workbook's Systems and Access tabs, or any access register they point you to.
 - Email. Search the last 12 months for invoices, receipts, renewals, trial and welcome emails, e.g. invoice, receipt, subscription, renewal, "your plan", "welcome to", "verify your email", "new sign-in". Group by sending company. Leave out personal purchases and suppliers of physical goods.
-- The store admin. On Shopify, installed apps are under Settings, then Apps and sales channels, and each app's page shows what store data it can access. Read it with a browser tool if you have one. Otherwise ask them to paste or screenshot the list. Don't rely on the store connector for this, since it may not list other apps' access.
+- The store admin. On Shopify, the store's apps are under Settings, then Apps and sales channels, and each app's page shows what store data it can access. Read it with a browser tool if you have one. Otherwise ask them to paste or screenshot the list. Don't rely on the store connector for this, since it may not list other apps' access.
 - Google Workspace. Third-party apps connected to company accounts are in the Admin console under Security, then Access and data control, then API controls. Only admins can see it, so ask the admin for the list if you can't reach it.
-- Slack. Installed apps are on the workspace's Manage apps page. Ask an admin for the list if you can't reach it.
+- Slack. The workspace's apps are on the workspace's Manage apps page. Ask an admin for the list if you can't reach it.
 - Agencies, freelancers and contractors with logins. Ask, and check the Access tab.
 
 Show the combined list and ask them to add anything missing and remove anything wrong before you research it.
@@ -40,7 +40,7 @@ Set Next step for each system.
 - Cut access. It has more access than it needs.
 - Ask vendor. Certification, retention or deletion is Not found.
 - Replace. High risk with no fix, e.g. a recent breach and customer data access.
-- Remove. Nobody uses it any more. Add it to the Offboarded systems tab once it's uninstalled or cancelled.
+- Remove. Nobody uses it any more. Add it to the Offboarded systems tab once it's removed or cancelled.
 
 Then list which systems need an email, grouped by template, and ask which ones to draft (see email-templates.md). Tell them each system's owner is responsible for its next step, and that the rows also show on their team tab's Step 2.
 
@@ -51,7 +51,7 @@ Then list which systems need an email, grouped by template, and ask which ones t
 - Offer to draft a deletion request for every No.
 
 ## Part 4. Assess a new partner before onboarding
-Run this before anyone signs up, installs an app, or gives an agency or contractor access.
+Run this before anyone signs up, adds an app, or gives an agency or contractor access.
 - Ask what it's for, who wants it, what data and access it would get, and who'll own it.
 - Research it the same way as Part 2.
 - Rate the risk with the risk key. High risk partners need the security contact's OK before anyone signs up.
