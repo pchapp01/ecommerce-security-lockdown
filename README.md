@@ -33,6 +33,7 @@ This plugin is a set of instructions for Claude. It runs no code of its own, ins
 - **Creates, only after you say yes.** The security workbook, rows in it, a security channel if you ask for one, and email drafts. The one exception is the private sweep checklist, which goes in the person's own drive. You share the workbook with your company yourself.
 - **Never.** It never sends an email, submits a report form, deletes, archives, uninstalls, changes anyone's access or changes sharing. You do those yourself. It never repeats a password, key or customer's personal details back to you. It describes them instead.
 - **Keeps nothing.** Anything it finds stays in your own accounts. The shared workbook only ever holds statuses, system names and vendor facts, never where sensitive data sits.
+- **Your conversation holds what Claude read.** To find a password or customer export, Claude has to read it, so the text sits in your Claude conversation even though Claude never repeats it back. Once you've cleaned up, delete the conversation, and delete the private checklist and empty your drive's trash.
 
 ## Getting started
 
