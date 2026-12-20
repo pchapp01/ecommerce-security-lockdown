@@ -25,7 +25,7 @@ Before starting a part, read its reference file.
 - Part 6. references/fake-sites.md, plus the takedown templates in references/email-templates.md
 
 ## Company details
-Whoever shares this skill with their team can fill these in. If any are blank, ask once at the start and use the answers for the rest of the conversation.
+If any of these are blank, ask once at the start and use the answers for the rest of the conversation.
 - Company name:
 - Company email domain (e.g. example.com):
 - Password manager the team uses (e.g. 1Password, Bitwarden):
