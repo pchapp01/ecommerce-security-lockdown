@@ -1,8 +1,8 @@
 # Privacy policy
 
-Last updated 20 December 2026.
+Last updated 27 December 2026.
 
-This policy covers the ecommerce-security-lockdown plugin for Claude, published by Pete Chappell. The plugin is a set of instructions for Claude. It runs no code of its own, adds no software, has no servers and declares no MCP servers. The publisher never receives, sees or stores any of your data.
+This policy covers the ecommerce-security-lockdown plugin for Claude, published by Pete Chappell. The plugin is a set of instructions for Claude. It runs no code of its own and has no servers. The publisher never receives, sees or stores any of your data.
 
 ## What the plugin reads
 
