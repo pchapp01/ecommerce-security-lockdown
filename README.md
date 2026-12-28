@@ -4,6 +4,8 @@ Helps a small eCommerce team lock down its security. Attackers look for the weak
 
 Security is everyone's responsibility, so the work is split into a quick start and seven parts, each with a clear owner. Each person's own findings stay private. Only statuses roll up to the team and company view.
 
+This is general information, not advice. See the [disclaimer](#disclaimer).
+
 ## What it does
 
 | Part | Who it's for | Ask Claude something like |
@@ -42,6 +44,14 @@ It also has email templates for asking vendors for security information, cutting
 - The takedown and copyright notices are formal documents. If you're unsure about sending one, check with a lawyer first.
 - Vendor certifications are recorded as each vendor's own claim unless they share the report itself.
 - This helps you find and fix common gaps. It doesn't replace an audit by a security professional, or an incident response specialist or lawyer if you've been hacked.
+
+## Disclaimer
+
+This plugin gives general information to help small teams with everyday security. It isn't legal, insurance, financial or professional security advice, and using it doesn't make the publisher your adviser.
+
+Laws, reporting deadlines, vendors and websites change, and Claude can make mistakes or miss things. Check anything important with a qualified professional, your insurer or the relevant authority before you rely on it. Don't let that hold up urgent steps, like calling your bank.
+
+You're responsible for the decisions you make and the changes you carry out. The plugin is provided as is, without warranties of any kind. To the extent the law allows, the publisher isn't liable for any loss, damage, claim or cost that comes from using it or relying on it. Nothing here limits any right that can't be excluded by law.
 
 ## Licence
 
