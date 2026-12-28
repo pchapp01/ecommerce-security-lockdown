@@ -2,10 +2,10 @@
 
 ## How to draft
 - After a review, list which systems need which email and ask which ones to draft.
-- Fill in every bracket. Use the company name from the company details, and ask who the email should come from.
+- Fill in every bracket from what the person tells you or what you've checked. Never fill one with a guess. Use the company name from the company details, and ask who the email should come from.
 - Find the vendor's contact. Look for a security or privacy email on their site (e.g. security@ or privacy@), an account manager in past emails, or their support form. If there's only a form, give the text for the form instead.
 - Create the drafts in their email only when they say yes. Never send. Tell them where the drafts are.
-- Log Email status as Drafted, with the date, on the matching workbook row.
+- Log Email status as Drafted, with the date, on the matching row in the systems and access register.
 - Never put customer data, passwords or keys in an email.
 - If email isn't connected, give the text in the reply.
 - Keep them short. Adjust the wording to the situation, but keep the ask and the date.
@@ -102,6 +102,8 @@ Thanks,
 
 # Takedown templates (Part 6)
 These go to registrars, hosts and their abuse teams. Fill them in from the company details and the evidence. Attach the screenshots or scan links. The two legal notices are formal, so if the person isn't sure about sending one, suggest they check with a lawyer first.
+
+Before drafting any of them, confirm who owns each logo, photo and piece of text, and list only what the business owns. Product photos often belong to a supplier or photographer. If the business has no registered trade mark, leave that line out.
 
 ## 6. Fake site report to a registrar or host
 
