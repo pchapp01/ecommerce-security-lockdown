@@ -41,4 +41,4 @@ The plugin is for businesses and isn't intended for anyone under 18.
 
 ## Changes and contact
 
-Changes to this policy are published in this file, with the date at the top. For questions, use the Support link on the plugin's directory listing, which opens its issues page on GitHub.
+Changes to this policy are published in this file, with the date at the top. For questions, open an issue on the plugin's GitHub page.
