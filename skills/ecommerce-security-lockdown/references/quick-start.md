@@ -20,7 +20,7 @@ For each one
 
 ## 2. Remove old access (10 minutes)
 - In the store admin and company email, look at the list of users. Find anyone who has left, and any agency or contractor who has finished. Suspend them or take away their access rather than deleting the account, because deleting it can delete their files or break an app they set up. Delete it later, once anything the business needs has been moved.
-- Look at the store's installed apps. Note any nobody recognises or uses, and check with the team before removing them, in case something depends on one.
+- Look at the list of apps on the store. Note any nobody recognises or uses, and check with the team before removing them, in case something depends on one.
 
 ## 3. Agree what happens if something goes wrong (5 minutes)
 - Name one security contact and a backup.

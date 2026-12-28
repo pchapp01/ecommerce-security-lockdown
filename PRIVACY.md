@@ -27,7 +27,7 @@ The plugin never sends an email, submits a form, deletes, archives, removes apps
 
 ## What it sends outside your connected services
 
-Claude searches the public web using your brand name and your vendors' names. These searches go to search engines, vendors' public security pages, certificate logs (crt.sh), urlscan.io and ad libraries such as the Meta Ad Library. A suspected fake site's address may also be checked on urlscan.io or Cloudflare Radar. After a suspected hack, Claude may read regulators' and government websites for current reporting rules. Your files, emails and personal data are never sent in these searches.
+Claude searches the public web using your brand name and your vendors' names. These searches go to search engines, vendors' public security pages, public certificate logs, website scan services and ad libraries such as the Meta Ad Library. A suspected fake site's address may also be checked on a website scan service, such as urlscan or Cloudflare Radar. Claude also searches by name for official reporting pages, and after a suspected hack it may read regulators' and government websites for current rules. Your files, emails and personal data are never sent in these searches.
 
 ## Where your data is kept
 
@@ -41,4 +41,4 @@ The plugin is for businesses and isn't intended for anyone under 18.
 
 ## Changes and contact
 
-Changes to this policy are published in this file, with the date at the top. For questions, open an issue at https://github.com/pchapp01/ecommerce-security-lockdown/issues.
+Changes to this policy are published in this file, with the date at the top. For questions, use the Support link on the plugin's directory listing, which opens its issues page on GitHub.

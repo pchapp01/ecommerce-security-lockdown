@@ -47,7 +47,7 @@ If they don't have cyber insurance, carry on with the steps below. For anything 
 
 ## Clicked a bad link or opened an attachment, but entered nothing
 1. Close the page or file. Don't enter anything, approve any sign-in prompt or call any number it shows.
-2. Ask whether a file was saved or opened, anything was installed, or they approved a sign-in or an app. If a file ran or something was installed, go to Malware. If they approved a sign-in or app, do the next section and remove the app.
+2. Ask whether a file was saved or opened, a new program or browser extension was added, or they approved a sign-in or an app. If a file ran or something new was added, go to Malware. If they approved a sign-in or app, do the next section and remove the app.
 3. If none of that happened, the risk is usually low. Update the device and browser, run its security scan, and watch for sign-in alerts over the next few days.
 4. Screenshot the message, report it to the security contact and warn the team, since others may have been sent it too.
 
@@ -103,24 +103,24 @@ Once the urgent steps are done, offer to help look, and get a yes first. If the 
 Tell the security contact, leadership and the insurer today, and suggest they speak to a privacy lawyer. The insurer may provide one. Deadlines can be short, and most start when the business becomes aware. The rules follow where the affected people are as well as where the business is, so ask which countries its customers are in.
 
 These were checked in December 2026 and are a starting point, not legal advice. Australia and the EU both have changes proposed, so check the regulator's current guidance before relying on them. Don't decide for the business whether it has to report.
-- Australia. If the Privacy Act covers the business and it suspects a breach likely to cause serious harm, it must take all reasonable steps to assess it within 30 days. That's a limit, not a target. Once it has reasonable grounds to believe there was one, it tells the OAIC and affected people as soon as practicable (oaic.gov.au). Many businesses turning over $3 million or less are exempt, but not all, e.g. health services and businesses that trade in personal information.
-- UK. Report to the ICO without undue delay, and within 72 hours where feasible, unless the breach is unlikely to put people at risk. If it's likely to put them at high risk, tell them too, without undue delay. The report can be sent in stages, so don't wait for every answer (ico.org.uk).
+- Australia. If the Privacy Act covers the business and it suspects a breach likely to cause serious harm, it must take all reasonable steps to assess it within 30 days. That's a limit, not a target. Once it has reasonable grounds to believe there was one, it tells the Office of the Australian Information Commissioner (OAIC) and affected people as soon as practicable. Many businesses turning over $3 million or less are exempt, but not all, e.g. health services and businesses that trade in personal information.
+- UK. Report to the Information Commissioner's Office (ICO) without undue delay, and within 72 hours where feasible, unless the breach is unlikely to put people at risk. If it's likely to put them at high risk, tell them too, without undue delay. The report can be sent in stages, so don't wait for every answer.
 - EU. The same rules as the UK, including 72 hours, reported to the data protection authority in the relevant country.
-- New Zealand. If it has caused or is likely to cause serious harm, tell the Privacy Commissioner and affected people as soon as practicable. The Commissioner's guide is ideally within 72 hours, even if the business is still investigating (privacy.org.nz).
+- New Zealand. If it has caused or is likely to cause serious harm, tell the Office of the Privacy Commissioner and affected people as soon as practicable, using its NotifyUs tool. The Commissioner's guide is ideally within 72 hours, even if the business is still investigating.
 - US. There's no single national rule for most businesses. Every state has its own, based on where the affected people live. Some set a fixed limit, e.g. 30 days to tell people in California and New York. Get advice early.
 - Anywhere else. Check with that country's privacy regulator.
 - Card details, in any country. Tell the payment provider straight away.
 
 ## If a ransom was paid, or they're thinking about it
-In Australia, a business that turns over $3 million or more a year, or runs certain critical infrastructure, must report a ransomware or cyber extortion payment within 72 hours of making it or learning it was made for them (cyber.gov.au). This is separate from any data breach report. Elsewhere, ask the insurer or a lawyer whether it has to be reported.
+In Australia, a business that turns over $3 million or more a year, or runs certain critical infrastructure, must report a ransomware or cyber extortion payment within 72 hours of making it or learning it was made for them. The form is on the Australian Signals Directorate's cyber security site, under Ransomware payment and cyber extortion payment reporting. This is separate from any data breach report. Elsewhere, ask the insurer or a lawyer whether it has to be reported.
 
 If they're thinking about paying, tell them that paying a sanctioned person or group can be an offence, including in Australia, the UK and the US, even if they didn't know who it was. It also doesn't guarantee they'll get their files back. They need the insurer's or a lawyer's advice first.
 
 ## Report the crime
-- Australia. ReportCyber at cyber.gov.au/report, or the 24 hour hotline on 1300 CYBER1 (1300 292 371)
-- UK. Report Fraud at reportfraud.police.uk or 0300 123 2040. It replaced Action Fraud. In Scotland, call Police Scotland on 101
-- New Zealand. NCSC NZ at ncsc.govt.nz/report
-- US. FBI's IC3 at ic3.gov. If money was sent, file it as soon as the bank has been called
+- Australia. ReportCyber, on the Australian Signals Directorate's cyber security site, or its 24 hour hotline on 1300 CYBER1 (1300 292 371)
+- UK. Report Fraud, the national police reporting service, online or on 0300 123 2040. It replaced Action Fraud. In Scotland, call Police Scotland on 101
+- New Zealand. The National Cyber Security Centre (NCSC NZ), under Report an incident
+- US. The FBI's Internet Crime Complaint Center (IC3). If money was sent, file it as soon as the bank has been called
 - Anywhere else. The local police or national cyber security agency
 
 ## Drafts you can offer
