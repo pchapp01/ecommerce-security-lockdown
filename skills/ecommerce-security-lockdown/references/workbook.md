@@ -122,5 +122,5 @@ Columns Partner | Data and access it would get | Risk | Conditions | Email statu
 - Remind them how to share each one, as above. Suggest they check the register's sharing again whenever a team lead changes.
 - Suggest the lead posts the workbook link, not the register link, in the security channel with one line asking each team to start on their tab.
 - Remind them the workbook only ever holds names, statuses, system names and reported fake sites. Where sensitive data sits goes in neither file.
-- Tell them each person runs the sweep from their own Claude, with this plugin turned on and their own accounts connected. The lead can show anyone who doesn't have it yet. Anyone without it does the manual checklist from references/sweep.md, so offer to write that out for the lead to share.
+- Tell them each person runs the sweep from their own Claude, with this plugin turned on and their own accounts connected. The lead can show anyone who doesn't have it yet. Anyone without it does the manual checklist from the sweep guide, so offer to write that out for the lead to share.
 - If they said yes to the trawl, move on to Part 2.

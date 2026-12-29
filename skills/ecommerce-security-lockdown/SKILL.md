@@ -33,7 +33,7 @@ Before starting a part, read its guide. Each guide is a Markdown file in this sk
 ## Company details
 If any of these are blank, ask once at the start of Parts 1 to 6, only for the ones that part needs, and use the answers for the rest of the conversation.
 - Company name:
-- Company email domain (the part after the @):
+- Company email domain (the last part of everyone's work email address):
 - Password manager the team uses (e.g. 1Password, Bitwarden):
 - Security contact, the person or team to flag problems to:
 - Cyber insurer and incident phone number, if they have one:
