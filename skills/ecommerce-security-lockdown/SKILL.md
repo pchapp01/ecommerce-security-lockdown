@@ -27,7 +27,7 @@ Before starting a part, read its reference file.
 - Part 1. references/workbook.md
 - Parts 2, 3 and 4. references/partner-review.md, plus references/email-templates.md before drafting any email
 - Part 5. references/sweep.md
-- Part 6. references/fake-sites.md to find and check fakes. Then references/report-ads.md for a fake ad or profile, or references/takedowns.md for a fake website, plus the takedown templates in references/email-templates.md. After reporting, references/follow-up.md
+- Part 6. To find and check fakes, the fake sites guide, references/fake-sites.md. To report a fake ad or profile, the ads guide, references/report-ads.md. To report a fake website, the takedown guide, references/takedowns.md, plus the takedown templates in references/email-templates.md. After reporting, the follow-up guide, references/follow-up.md
 - Part 7. references/hacked.md
 
 ## Company details

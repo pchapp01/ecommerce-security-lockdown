@@ -44,7 +44,7 @@ Set Next step for each system.
 - Replace. High risk with no fix, e.g. a recent breach and customer data access.
 - Remove. Nobody uses it any more. Add it to the Offboarded systems tab once it's removed or cancelled.
 
-Then list which systems need an email, grouped by template, and ask which ones to draft (see email-templates.md). Tell them each system's owner is responsible for its next step, and that each system also gets a status row in Step 2 of its owner team's tab in the workbook.
+Then list which systems need an email, grouped by template, and ask which ones to draft (see the email templates). Tell them each system's owner is responsible for its next step, and that each system also gets a status row in Step 2 of its owner team's tab in the workbook.
 
 With a yes, add those Step 2 rows, name, owner and status only, and check the team's Start here formula covers them. Then ask for each key system's user list, from its admin, and fill the register's Access tab with one row per person per system. Until that's done, tell team leads their Access check can't be finished.
 

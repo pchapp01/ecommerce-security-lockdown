@@ -3,7 +3,7 @@
 Find messages and files in the person's own accounts that hold sensitive data and shouldn't be sitting there, so they can clean them up. Search the way an attacker would if they got into this account. Expect that they'd use AI to trawl it, so assume anything you can find, they can find too.
 
 ## Before you start
-- Follow "Connect the systems they use" in SKILL.md. The sweep needs their email, chat and file storage to be worth running, so if none of those are connected, stop and say so.
+- Follow "Connect the systems they use" in the main instructions. The sweep needs their email, chat and file storage to be worth running, so if none of those are connected, stop and say so.
 - A spreadsheet tool builds the checklist sheet properly with a Status dropdown, colours and links. If there isn't one, make a plain version of the sheet in their drive.
 - Ask if they want their computer checked too. If you can reach folders on their computer, ask for read-only access to Desktop, Documents and the folder their browser saves files to, only. If you can't, give them the manual checklist at the end.
 
