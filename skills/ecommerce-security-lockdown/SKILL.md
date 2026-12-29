@@ -27,7 +27,7 @@ Before starting a part, read its reference file.
 - Part 1. references/workbook.md
 - Parts 2, 3 and 4. references/partner-review.md, plus references/email-templates.md before drafting any email
 - Part 5. references/sweep.md
-- Part 6. references/fake-sites.md, plus the takedown templates in references/email-templates.md
+- Part 6. references/fake-sites.md to find and check fakes, and references/takedowns.md to report them, plus the takedown templates in references/email-templates.md
 - Part 7. references/hacked.md
 
 ## Company details
