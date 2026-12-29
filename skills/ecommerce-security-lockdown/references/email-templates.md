@@ -140,7 +140,7 @@ Signed,
 [Date]
 
 ## 8. Australian copyright notice to an Australian host
-Australian hosts act on a notice in the prescribed form. Get the current form "Notice by copyright owner, licensee or agent of claimed infringement of copyright in copyright material" from Schedule 2, Part 3 of the Copyright Regulations 2017 on the Federal Register of Legislation, the Australian Government's official site for laws, and fill it in rather than writing your own wording. Older templates may still cite the Copyright Regulations 1969, which were replaced in 2017.
+Australian hosts act on a notice in the prescribed form. Get the current form for a notice of claimed infringement of copyright in copyright material, from Schedule 2, Part 3 of the Copyright Regulations 2017 on the Federal Register of Legislation, the Australian Government's official site for laws, and fill it in rather than writing your own wording. Older templates may still cite the Copyright Regulations 1969, which were replaced in 2017.
 
 Address it to the host's designated representative. In the description and location of the material, list each item with where it appears on the fake site, e.g.
 - Logo. Top left of every page.

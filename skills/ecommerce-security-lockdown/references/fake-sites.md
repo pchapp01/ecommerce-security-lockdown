@@ -37,7 +37,7 @@ If a site won't open, it's likely geo-blocked to its target market. Tell the per
 
 Take screenshots with a browser tool if you have one. Otherwise ask the person to.
 
-Once a fake is confirmed and the evidence is saved, use takedowns.md to report it.
+Once a fake is confirmed and the evidence is saved, use report-ads.md for an ad or profile, or takedowns.md for a website.
 
 ## Keep checking
 Fakes come back under new domains. Offer to run this search every week as a scheduled task, if their Claude can schedule tasks, listing anything new for the security contact. Only set it up if they say yes. It covers the public web only, never the support inbox, and it only lists what it finds.
