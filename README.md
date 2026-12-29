@@ -4,7 +4,7 @@ Helps a small eCommerce team lock down its security. Attackers look for the weak
 
 Security is everyone's responsibility, so the work is split into a quick start and seven parts, each with a clear owner. Each person's own findings stay private. Only statuses roll up to the team and company view.
 
-This is general information, not advice. See the [disclaimer](#disclaimer).
+This is general information, not advice. See the disclaimer at the end.
 
 ## What it does
 
