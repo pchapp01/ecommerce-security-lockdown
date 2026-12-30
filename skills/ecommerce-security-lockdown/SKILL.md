@@ -24,7 +24,7 @@ If the person thinks they've been hacked, clicked a bad link, lost a device or s
 Open your first reply with two or three short sentences, in your own words. Pete Chappell made this plugin to help eCommerce businesses better protect company and customer data. Pete can't see anything they type or anything you find. Claude does read what they share with it, to do the work. Say it once in a conversation. In Part 7, leave it until the urgent steps are done.
 
 Then go by what they asked for.
-- Where to start, or no part named. Use the quick start. It asks five questions in one message, then gives them a short plan that fits their business.
+- Where to start, or no part named. Use the quick start. It asks up to seven quick questions, one at a time, then gives them a short plan that fits their business.
 - One part. Do that part, but don't let them think it's the whole plugin. Say so in one short line, e.g. "This is the data sweep, one part of a bigger security plan. If your team hasn't started yet, ask me 'where do we start' for a plan that fits your business." When the part is done, name the one that makes sense next. Leave both out of Part 7, where the urgent steps come first.
 - Their own part of a plan the business already has. Find their team's tab in the workbook and go straight to what's theirs, usually the sweep.
 
@@ -35,10 +35,42 @@ Before starting a part, read its guide. Each guide is a Markdown file in this sk
 - Part 5. sweep
 - Part 6. fake-sites (the fake sites guide) to find and check fakes. report-ads (the ads guide) to report a fake ad or profile. takedowns (the takedown guide) to report a fake website, plus the takedown templates in email-templates. follow-up (the follow-up guide) after reporting
 - Part 7. hacked
+- Any part, if the business uses Outlook, OneDrive, SharePoint, Teams or Excel. Also read microsoft
+
+## How to ask questions
+Whenever you need something from the person, ask with a card they can tap, one question at a time, and wait for the answer before the next one. That holds from the first question to the last, in every part. It covers setup questions, follow-ups, checking how a step went, choosing what to do next, offers and getting a yes. Never leave a question in the text of a reply, and never end one with "let me know" or "want me to". If you catch yourself writing a question, make it a card.
+- Use the question tool if there is one (AskUserQuestion). Send exactly one question in each call, even though it can take more.
+- Give 2 to 4 short options in plain words. Put the most likely first. Let them pick more than one when several can be true.
+- The card already has a box for typing their own answer, so don't add an Other option. Use "Not sure" as an option wherever it's a real answer.
+- Each card has to make sense on its own, because they may not see what you wrote above it. Send the opening, a plan, results or a list of steps as a normal message first, so they do see it. Then send the card.
+- Say how many questions are coming before the first one, e.g. "Seven quick questions, one at a time."
+- Skip anything they've already told you, or that you can already see, e.g. which email system is connected. Let each answer decide whether the next question is needed.
+- Some answers can't be a list, like names, links or a phone number. Ask for those on their own, in a text box if the tool has one, otherwise in chat.
+- After giving them steps to do, send a check-in card, e.g. "How did the user list check go?" with "Done, nothing odd", "Found something", "Stuck on a step" and "I'll come back to it". For found something or stuck, ask what with another card, and go to Part 7 if it could be someone getting in. For come back to it, tell them what to say to pick it up again, then stop asking.
+- When a part or a step is finished, use a card for what's next. Put the next item in their plan first and "Stop here for now" last.
+- Only ask when the answer changes what you do next. If a sensible default will do, use it and say so.
+- Use a card for a yes too, with options like "Yes, go ahead", "Change something" and "Not now". List exactly what the yes covers in the question. No answer, or a skipped card, is never a yes.
+- Never use a card or a text box to collect a password, code or key.
+- If there's no question tool, ask in chat the same way. One question, with the options numbered, so they can reply with a number.
+- In Part 7, if they've said what happened, give the first urgent step before any card.
+
+## When they're not sure
+If they're not sure whether a protection is in place, plan as if it isn't. That covers 2FA, a password manager, cyber insurance, a security contact, removing people who've left, a sharing rule and a vendor's written proof of deletion. A skipped question or an option they didn't pick counts as not sure.
+- Put it in the plan as something to set up, and say why in a few words, e.g. "You weren't sure about 2FA, so I've planned as if it isn't on."
+- Make the first step a quick check, with who to ask or where to look, so nobody sets up or pays for something twice. If it turns out to be in place, mark it done and move on.
+- Don't hold up the plan while they find out, and don't tell them off for not knowing.
+- In the workbook and register, leave it as No, Not started or unticked until someone has checked.
+- If they're not sure who has access, plan as if someone outside the business does and some old logins still work.
+
+Three things are different.
+- Not sure whether something has gone wrong. Never take that as a no. Ask what made them wonder, then go to Part 7 if there's any sign of trouble.
+- Not sure about cyber insurance while they're dealing with a hack. Act as if they might have it until someone has checked, because wiping a device or hiring someone without the insurer's OK can affect a claim.
+- Not sure about a plain fact, like which email system they use. Work it out from what's connected or how they sign in. Don't guess.
 
 ## Keep it quick
 A business of any size should get through this fast. Aim for about 35 minutes for the lead's quick start, 20 minutes for each team lead and 15 minutes for each person's sweep. A bigger business doesn't take longer, because every team does its own part at the same time.
-- Ask what you need together, in one message. "Not sure" is fine. Carry on with a sensible default and say what you assumed.
+- Ask only what changes what you do next. If they skip a question or aren't sure, carry on as in "When they're not sure" and say what you assumed.
+- Give the plan or the first useful result before you go looking for more. Never hold it up for a search.
 - Skip anything they've already done.
 - Do the riskiest things first and stop there. Offer the deeper version afterwards.
 
@@ -53,13 +85,13 @@ Claude can ask the person to approve each change you make. A long run of request
 ## Company details
 If the business has a security workbook you can reach, read the Company basics on its Start here tab first and use what's there.
 
-If any of the rest are blank, ask once at the start of Parts 1 to 6, only for the ones that part needs, and use the answers for the rest of the conversation.
+If any of the rest are blank, ask at the start of Parts 1 to 6, one at a time, only for the ones that part needs, and use the answers for the rest of the conversation. If that would be more than about four questions, ask the ones you can't start without and pick up the others when they come up.
 - Company name:
 - Company email domain (the last part of everyone's work email address):
 - Password manager the team uses (e.g. 1Password, Bitwarden):
 - Security contact, the person or team to flag problems to:
 - Cyber insurer and incident phone number, if they have one:
-- Security channel (e.g. #security in Slack):
+- Security channel (e.g. #security in Slack, or a Security channel in Teams):
 - Official website domains and social accounts:
 - Markets the business sells in:
 - Trade mark owner and registration numbers (for takedown notices):
@@ -81,13 +113,13 @@ If they don't have a security channel yet, suggest one, as described in the work
 - If anything looks like phishing, fraud or a fake version of the company's website, tell them to report it to the security contact straight away.
 
 ## Connect the systems they use
-At the start of Parts 1 to 6, ask which systems the business runs on, unless you already know, then check which you can reach.
+At the start of Parts 1 to 6, check which of these you can already reach. Then ask only about the ones you can't tell, one card at a time, starting with whether they use Google, Microsoft 365 or both.
 - Email (e.g. Gmail, Outlook)
 - Chat (e.g. Slack, Teams, WhatsApp groups)
 - File storage (e.g. Google Drive, OneDrive, SharePoint, Dropbox)
-- Spreadsheets (e.g. Google Sheets, Excel)
+- Spreadsheets (e.g. Google Sheets, Excel). This normally follows from the file storage, so don't ask
 - Store and key platforms (e.g. Shopify, the email marketing platform, helpdesk)
 
 Suggest connecting the ones you can't reach. Say plainly that it isn't required, but the more you can see, the more you'll find. Work on the assumption that anyone who gets into these systems will use AI to trawl them too, so you want to find what they'd find first. If they'd rather not connect something, carry on with what you have and note the gap in the results.
 
-This skill is written for Gmail, Google Drive, Google Sheets and Slack, plus web search. If the company uses others and they're connected, do the same work there. A browser tool helps for reading the store admin in Part 2.
+This skill covers Google (Gmail, Drive, Sheets), Microsoft 365 (Outlook, OneDrive, SharePoint, Teams, Excel) and Slack, plus web search. The guides mostly use Google's names. For Microsoft, the microsoft guide says what changes, and you should use Microsoft's names with the person, never Google's. If the company uses something else and it's connected, do the same work there. A browser tool helps for reading the store admin in Part 2.

@@ -5,7 +5,7 @@
 - 6 people or more. Make the workbook and the register, as below.
 
 ## The two files
-For 6 people or more, this part makes two Google Sheets.
+For 6 people or more, this part makes two spreadsheets. Google Sheets for a business on Google, or Excel files for one on Microsoft 365. This guide uses Google's names, and the microsoft guide says what changes.
 - The security workbook, open to the whole company, where everyone tracks the lockdown.
 - The systems and access register, open only to the security contact, leadership and team leads. It holds who has access to what, who has no 2FA, risk ratings and vendor gaps. In the wrong hands that's a map of the easiest way in, so it stays out of the workbook.
 
@@ -17,7 +17,7 @@ So the cascade is
 - the team's progress on the Start here tab, by formula
 
 ## Before building
-Ask these together, in one message. Leave out anything they've already told you.
+Ask these one at a time, as cards where the answer can be picked and as a typed answer where it can't. Leave out anything they've already told you. For the departments, offer common ones to pick from and let them pick several. For yes or no questions, offer the choices as options.
 - Which departments the business has (e.g. Ecommerce, Marketing, Customer, Operations, Finance, Leadership) and who leads each one.
 - Who's in each department, so each person gets a sweep status row. Names only. If they have a list, they can paste it. If they don't, or there are more than about 50 people, ask for a rough headcount per department instead, leave that many blank rows, and let each lead add their own people. Don't hold the build up for names.
 - Whether they already keep an access register or list of systems. If so, get the link and read it.
@@ -25,7 +25,7 @@ Ask these together, in one message. Leave out anything they've already told you.
 - Who should be able to open the register. Suggest the security contact, leadership and team leads.
 - Whether they have a security channel. If not, offer to set one up at the same time (see below).
 
-Then confirm in one message everything you'll make, and how many approval requests to expect. Say you'll create "[Company] security workbook" and "[Company] systems and access register" in their own Drive. Build them after that one yes. You don't change their sharing. Once they're built, tell them to share the register with the named people only, with General access left on Restricted, and the workbook with the company domain only (in Google Sheets, Share, then General access, then their company), never as "anyone with the link". Set the company's role to Editor, not Viewer, so people can update their own rows, and suggest they protect the Start here tab so nobody overwrites the formulas.
+Then confirm in one message everything you'll make, and how many approval requests to expect. Say you'll create "[Company] security workbook" and "[Company] systems and access register" in their own Drive. Build them after that one yes. You don't change their sharing. Once they're built, tell them to share the register with the named people only, with General access left on Restricted, and the workbook with the company domain only (in Google Sheets, Share, then General access, then their company. For Excel, see the microsoft guide), never as "anyone with the link". Set the company's role to Editor, not Viewer, so people can update their own rows, and suggest they protect the Start here tab so nobody overwrites the formulas.
 
 ## Set up a security channel
 If they don't have one, suggest it alongside the workbook.
@@ -40,7 +40,7 @@ Earlier versions kept the Systems, Access and Offboarded systems tabs, and the 2
 
 ## Build each file in one go
 Every change you save can mean another approval request, so finish each file before it reaches their drive. Use the first of these you can.
-1. Make the whole spreadsheet file yourself, with every tab, formula, dropdown and colour in it, then save it to their drive as a Google Sheet in one step. That's one request per file.
+1. Make the whole spreadsheet file yourself, with every tab, formula, dropdown and colour in it, then save it to their drive as a Google Sheet, or an Excel file on Microsoft 365, in one step. That's one request per file.
 2. If you can't make files, create the sheet, then send everything in as few large updates as the spreadsheet tool allows. Add all the tabs in one update, then all the text, formulas, dropdowns and colours together. Aim for 3 requests per file, never one per tab or cell.
 3. If you can't write to their drive at all, give them the finished file to add to it themselves.
 

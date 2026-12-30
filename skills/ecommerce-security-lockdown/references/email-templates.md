@@ -1,7 +1,8 @@
 # Email templates
 
 ## How to draft
-- After a review, list which systems need which email and ask which ones to draft.
+- After a review, list which systems need which email and ask which ones to draft. Use a card they can pick several from.
+- Outlook drafts made through the Microsoft 365 connector can't carry attachments, so tell them what to attach before they send it.
 - Fill in every bracket from what the person tells you or what you've checked. Never fill one with a guess. Use the company name from the company details, and ask who the email should come from.
 - Find the vendor's contact. Look for a security or privacy email on their site (e.g. security@ or privacy@), an account manager in past emails, or their support form. If there's only a form, give the text for the form instead.
 - Create the drafts in their email only when they say yes. Never send. Tell them where the drafts are. Each draft can need its own approval, so if there are more than about 5, offer to put the text in your reply for them to copy instead, or do the high risk ones first.

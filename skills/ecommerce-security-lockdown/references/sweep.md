@@ -6,12 +6,13 @@ Find messages and files in the person's own accounts that hold sensitive data an
 Write this before you search or open anything, even if they've told you to go ahead. Keep it short.
 1. The opening from the main instructions, who made this and what they can't see.
 2. The approvals tip, in your own words. If they're asked to approve a search or a read, choosing Always allow for that tool means they're asked once, not for every file. It stays on in later chats, so they can set it back to Needs approval in the connector's settings afterwards. It's only for searching and reading, never for anything that changes, sends or shares.
-3. Two questions. Which team are they in, and do they want their computer checked too?
+3. Two cards, one after the other. First, which team are they in. Offer the four that fit the business best from the list under "What to add for their team", and they can type another. Then, do they want their computer checked too, with Yes and No as options.
 
-Then wait for their answer. If they've already answered both, start searching in the same reply, straight after the tip.
+Wait for each answer. If they've already answered both, start searching in the same reply, straight after the tip.
 
 ## Before you start
 - Follow "Connect the systems they use" in the main instructions. The sweep needs their email, chat and file storage to be worth running, so if none of those are connected, stop and say so.
+- If they use Outlook, OneDrive, SharePoint or Teams, read the microsoft guide first. It says where to search, and what to add to the manual checklist.
 - A spreadsheet tool builds the checklist sheet properly with a Status dropdown, colours and links. If there isn't one, make a plain version of the sheet in their drive.
 - If they want their computer checked and you can reach folders on their computer, ask for read-only access to Desktop, Documents and the folder their browser saves files to, only. If you can't, give them the manual checklist at the end.
 
@@ -45,7 +46,7 @@ Keep it light, because every search and every file can mean another approval req
 - If the search result already shows what something is and who can see it, list it without opening it. Open only what you can't judge any other way, most serious first and about 10 at most. List the rest as not opened yet, with a count.
 - Stop there, even if you can think of more to search for. That's what the full pass is for.
 - Ask once, before you finish, for a yes to the checklist sheet and their workbook status together.
-- Say plainly that it's a quick pass and not an all-clear, what you covered and what you didn't. Then offer the full pass, which is everything under "Where and how to search".
+- Say plainly that it's a quick pass and not an all-clear, what you covered and what you didn't. Then use a card to offer the full pass, which is everything under "Where and how to search".
 
 What to add for their team
 - Finance. Bank details, card numbers, payslips, and emails asking to change a supplier's bank account.
@@ -79,8 +80,8 @@ Things Claude can't check. Give them this list to do themselves.
 - Desktop, Documents and the browser's saved files folder, if you couldn't check them. Delete old exports and ID scans, then empty the Bin
 - Passwords saved in Chrome, Safari or Edge. Move them to the password manager, then delete them from the browser
 - Email forwarding and filters (in Gmail, Settings, then the Forwarding tab, then the Filters tab. In Outlook, Rules and Forwarding). Flag to the security contact any forwarding to an outside address they don't recognise
-- Devices signed in to their work account (for Google, Google Account, then Security, then Your devices). If there's one they don't recognise, screenshot it, sign it out, change the password, then stop and go to Part 7
-- Third-party apps connected to their work account (for Google, Google Account, then Security, then third-party connections). Remove any they don't use. If there's one they don't recognise, screenshot it and tell the security contact before removing it
+- Devices signed in to their work account (for Google, Google Account, then Security, then Your devices. For Microsoft, their My Account page, then My sign-ins and Devices). If there's one they don't recognise, screenshot it, sign it out, change the password, then stop and go to Part 7
+- Third-party apps connected to their work account (for Google, Google Account, then Security, then third-party connections. For Microsoft, their My Apps page). Remove any they don't use. If there's one they don't recognise, screenshot it and tell the security contact before removing it
 - Photos and screenshots on their phone of logins, cards or ID. Delete them, then empty Recently Deleted
 
 ## Output
@@ -111,7 +112,7 @@ End with
 - a reminder to change each one before deleting the old copy, and to put the new one straight into the password manager
 - if a login may already have been used by someone else, e.g. a sign-in they don't recognise, an offer to go to Part 7 before anything is deleted
 - anything you couldn't check, plus the manual checklist
-- a reminder that deleted files sit in the drive's trash for a while (30 days in Google Drive), so empty their own trash once they've cleaned up. Only a shared drive manager can clear shared drive files early, so tell them to send those to the security contact
+- a reminder that deleted files sit in the drive's trash for a while (30 days in Google Drive, up to 93 in a Microsoft work account), so empty their own trash once they've cleaned up. Only a shared drive manager can clear shared drive files early, so tell them to send those to the security contact
 - if you made the checklist sheet, a prompt to add anything else they find as they clean up, and a reminder to delete it and empty trash once every row is Done, because the sheet itself shows where everything sensitive sits. If anything was flagged as a possible breach, they check with the security contact before deleting it or emptying trash
 - one line they can send the security contact with counts only, e.g. "Sweep done. 6 found, 2 high, all cleaned up except 1 flagged to you"
 

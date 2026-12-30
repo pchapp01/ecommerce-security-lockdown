@@ -8,8 +8,8 @@ This policy covers the ecommerce-security-lockdown plugin for Claude, published 
 
 When you ask it to, Claude reads the services you have connected to Claude yourself.
 
-- Email, chat, file storage and spreadsheets, such as Gmail, Slack, Google Drive and Google Sheets.
-- Your store admin, only if you give Claude browser access.
+- Email, chat, file storage and spreadsheets, such as Gmail, Google Drive, Google Sheets, Outlook, OneDrive, SharePoint, Teams, Excel and Slack.
+- Your store's list of apps and what each one can access, through a store connector you've connected or browser access if you give it.
 - Folders on your computer, only the ones you choose to share.
 
 The sensitive data sweep looks for passwords, API keys, customer exports, payment details and staff ID or HR files, so it can tell you where they are. Claude asks before searching your email or store for systems, cancellations, fake site reports or signs of a hack.
@@ -18,8 +18,8 @@ The sensitive data sweep looks for passwords, API keys, customer exports, paymen
 
 Only in your own accounts, and only after you say yes.
 
-- The security workbook, a Google Sheet in your own drive for the whole company. It holds company basics such as your security contact and official websites, staff names, statuses, system names and reported fake sites.
-- The systems and access register, a separate Google Sheet in your own drive for the people you choose. It holds staff names, the systems each person can access, whether 2FA is on, risk ratings and vendor facts. For a team of up to 5, one private checklist sheet takes the place of both. None of them holds passwords, customer details or where sensitive data sits.
+- The security workbook, a Google Sheet or Excel file in your own drive for the whole company. It holds company basics such as your security contact and official websites, staff names, statuses, system names and reported fake sites.
+- The systems and access register, a separate Google Sheet or Excel file in your own drive for the people you choose. It holds staff names, the systems each person can access, whether 2FA is on, risk ratings and vendor facts. For a team of up to 5, one private checklist sheet takes the place of both. None of them holds passwords, customer details or where sensitive data sits.
 - A private sweep checklist in the person's own drive. It describes each item and links to where it is, without repeating any password, number or customer detail.
 - Email drafts you have asked for, a security channel if you ask for one, and a weekly scheduled search for fake sites if you ask for one. That search covers the public web only.
 

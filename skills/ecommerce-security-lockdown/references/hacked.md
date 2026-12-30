@@ -1,11 +1,11 @@
 # Part 7. Respond to a suspected hack
 
-For when someone thinks an account, device or payment has been compromised. Be calm and brief. Give the most urgent step first, a few at a time, and wait for an answer. Don't make them read a long list, and don't ask setup questions first.
+For when someone thinks an account, device or payment has been compromised. Be calm and brief. Give the most urgent step first, a few at a time, then check in with a card, e.g. Done / Can't do it / Something else has happened. Never hold up an urgent step to wait for a card. Don't make them read a long list, and don't ask setup questions first.
 
 You guide and draft. The person makes every change, call and report themselves. This is general guidance, not legal advice or a replacement for an incident response specialist.
 
 ## First, ask one question
-"What's happened, and is it still going on?" Then go to the matching steps. If they've already told you money was sent, don't ask first. Tell them to call the bank. If more than one fits, money comes first, then email, then everything else.
+"What's happened, and is it still going on?" If they haven't said, use a card so it's one tap. Label Incident, question "What's happened?", options Money sent or bank details changed / Someone's in an account / Clicked a bad link / Lost device or ransomware. They can type anything else. Then go to the matching steps, and ask one thing at a time from there. If they've already told you money was sent, don't ask first. Tell them to call the bank. If more than one fits, money comes first, then email, then everything else.
 
 ## Stop the damage first, insured or not
 Give whichever of these fits straight away. They don't wait for the insurer, a specialist or an answer to another question.
@@ -18,7 +18,7 @@ Give whichever of these fits straight away. They don't wait for the insurer, a s
 - Pause any ads nobody recognises.
 
 ## If they have cyber insurance, the insurer leads
-Ask about insurance in the same message as the first urgent step, and carry on while they find out. It can be part of a wider business policy, so whoever handles insurance may need to check.
+Straight after giving the first urgent step, ask whether they have cyber insurance, with Yes, No and Not sure as options, and carry on while they find out. It can be part of a wider business policy, so whoever handles insurance may need to check. If they're not sure, don't treat it as a no yet. Get someone to check the policy or call the broker now, and hold off on the things below that need the insurer's OK if they can safely wait.
 
 - Call the insurer's incident line as soon as the urgent step is under way, day or night if it has one. The number is on the policy. Have the policy number ready, and call rather than email if email might be compromised.
 - Follow the insurer's action plan from then on. Where it differs from this guide, the insurer's plan wins. Use this guide to fill gaps and draft messages.
@@ -31,7 +31,7 @@ Ask about insurance in the same message as the first urgent step, and carry on w
 
 If they can't reach the insurer, leave a message, note the time, keep trying and carry on with the steps below. Hold off on anything in the list above if it can safely wait.
 
-If they don't have cyber insurance, carry on with the steps below. For anything serious, like ransomware or customer data being taken, suggest an incident response specialist.
+Once they know they don't have cyber insurance, carry on with the steps below. For anything serious, like ransomware or customer data being taken, suggest an incident response specialist.
 
 ## For every case
 - Call the security contact, or the owner if there isn't one. Don't use email or chat if either might be compromised, because the attacker may be reading it.
@@ -60,6 +60,7 @@ If they don't have cyber insurance, carry on with the steps below. For anything 
 
 ## Email account taken over
 Email comes before other accounts, because it can reset them.
+If it's Outlook or Microsoft 365, use the Microsoft steps in the microsoft guide as well.
 1. Do the steps above for the email account. If they're locked out, the company's email admin can reset it, or they use the provider's own account recovery page.
 2. Check and remove, after a screenshot, any forwarding, filters or rules, recovery email or phone, connected apps, app passwords and delegated access they didn't set up. Attackers use these to get back in after a password change.
 3. Look in sent mail, trash and archived mail for messages they didn't send and password resets they didn't ask for. Change every account that was reset.
@@ -83,7 +84,7 @@ Email comes before other accounts, because it can reset them.
 3. If there's any, if the key was somewhere public, or if they can't tell, turn it off now, even if something breaks. Otherwise create a new one, switch over, then turn off the old one.
 
 ## Lost or stolen device
-1. Lock it remotely (Find My for Apple, Find Hub for Android, or the company's device manager). If it holds sensitive data and isn't likely to come back, erase it too, after checking with the insurer if there is one.
+1. Lock it remotely (Find My for Apple, Find Hub for Android, the microsoft guide for Windows, or the company's device manager). If it holds sensitive data and isn't likely to come back, erase it too, after checking with the insurer if there is one.
 2. Sign it out of email, chat, the password manager and the store.
 3. Report it to the police and keep the reference number for the insurer.
 
