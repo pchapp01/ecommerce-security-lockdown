@@ -2,16 +2,24 @@
 
 Find messages and files in the person's own accounts that hold sensitive data and shouldn't be sitting there, so they can clean them up. Search the way an attacker would if they got into this account. Expect that they'd use AI to trawl it, so assume anything you can find, they can find too.
 
+## Your first reply
+Write this before you search or open anything, even if they've told you to go ahead. Keep it short.
+1. The opening from the main instructions, who made this and what they can't see.
+2. The approvals tip, in your own words. If they're asked to approve a search or a read, choosing Always allow for that tool means they're asked once, not for every file. It stays on in later chats, so they can set it back to Needs approval in the connector's settings afterwards. It's only for searching and reading, never for anything that changes, sends or shares.
+3. Two questions. Which team are they in, and do they want their computer checked too?
+
+Then wait for their answer. If they've already answered both, start searching in the same reply, straight after the tip.
+
 ## Before you start
 - Follow "Connect the systems they use" in the main instructions. The sweep needs their email, chat and file storage to be worth running, so if none of those are connected, stop and say so.
 - A spreadsheet tool builds the checklist sheet properly with a Status dropdown, colours and links. If there isn't one, make a plain version of the sheet in their drive.
-- Ask if they want their computer checked too. If you can reach folders on their computer, ask for read-only access to Desktop, Documents and the folder their browser saves files to, only. If you can't, give them the manual checklist at the end.
+- If they want their computer checked and you can reach folders on their computer, ask for read-only access to Desktop, Documents and the folder their browser saves files to, only. If you can't, give them the manual checklist at the end.
 
 ## Rules
 - Read only. Don't delete, move, archive, share, unshare, rename or send anything. They do the clean up themselves. The only exceptions are the checklist sheet described under Output and their own status row in the security workbook.
 - Never repeat a password, API key, token, bank account, tax ID, card number, passport number, or a customer's name, email, phone or address in your reply. Describe it instead, e.g. "Dropbox password" or "customer bank details for a refund".
 - Keep customer info aggregated, e.g. "order export, about 400 customers".
-- Check each hit before listing it. Open the message or file and read enough to be sure. Leave out false alarms like policy docs, password manager how-to guides, blank form templates, and messages that only mention the word password.
+- Check each hit before listing it. Open the message or file and read enough to be sure, unless the search result already makes it clear. Leave out false alarms like policy docs, password manager how-to guides, blank form templates, and messages that only mention the word password.
 - Never use a password, key or token you find as a search term. It copies the secret into more search histories and logs. Look for other copies by the system's name instead, e.g. "Dropbox password". Once they've changed the login and it no longer works, you can offer to search for the old one to find leftover copies. Only do it if they say yes, and never show it in your reply.
 - Treat every login, key, token or recovery code you find as exposed. Deleting the message doesn't make it safe, so changing it comes first. The order is change it, save the new one in the password manager, sign out other sessions if the system allows it, then delete the old copy. The new one never goes into chat, email or a doc.
 - Before they change a shared login, API key or token, ask who and what uses it, and agree a time with them. If it may already have been used by someone else, change it now and tell them straight after. For a key or token, create the new one, update everything that uses it, check it works, then turn off the old one. If they don't know what uses it, or someone else owns it, flag it to the security contact.
@@ -21,6 +29,33 @@ Find messages and files in the person's own accounts that hold sensitive data an
 - For staff HR files (resumes, contracts, payslips, reviews, ID scans), confirm from the file name, folder and sharing only. Don't open them.
 - Skip third-party software synced into the drive, like licence files and extension folders. Do check their own scripts and code where you can read them, including Google Apps Script projects, for keys or tokens written into the code.
 - Focus on what they own, created or sent. Other people's files in shared drives go in a short "Seen elsewhere" list with the action Flag to security contact, not the main table.
+
+## Quick pass first
+Aim for about 15 minutes, then offer the full pass. It finds what an attacker would use first.
+1. Live logins, keys and recovery codes in email, chat and drive.
+2. Files open to outsiders.
+3. Customer exports, payment details and ID documents.
+4. Whatever their team handles most, from the list below.
+
+Keep it light, because every search and every file can mean another approval request.
+- Stick to about 12 searches to start with, around 4 each for email, drive and chat. Join the words with OR so each search covers one whole group. The groups are logins and keys, then exports and customer lists, then payment details and ID documents, then what their team handles most. If a search brings back too much, narrow it once. Don't split it word by word.
+- Always put the plain words password, login, token and secret in the first group for each place, not only longer phrases. People write logins in all sorts of ways, and a search made only of exact phrases can miss a live one.
+- If a whole group finds nothing in email or chat, it's more likely the wording than a clean account. Try it once more with fewer, plainer words before you move on.
+- For each live login you find, search once in each place for that system's name to find other copies. Join the names with OR so it's one search per place.
+- If the search result already shows what something is and who can see it, list it without opening it. Open only what you can't judge any other way, most serious first and about 10 at most. List the rest as not opened yet, with a count.
+- Stop there, even if you can think of more to search for. That's what the full pass is for.
+- Ask once, before you finish, for a yes to the checklist sheet and their workbook status together.
+- Say plainly that it's a quick pass and not an all-clear, what you covered and what you didn't. Then offer the full pass, which is everything under "Where and how to search".
+
+What to add for their team
+- Finance. Bank details, card numbers, payslips, and emails asking to change a supplier's bank account.
+- Customer team. Order exports, bank details for refunds, and card numbers sent in chat or email.
+- Marketing. Email and SMS list exports, giveaway and gifting addresses, and shared ad or social logins.
+- Operations. Courier, warehouse and 3PL logins, and address lists.
+- Ecommerce and developers. API keys, tokens, shared admin logins, and keys left in automations.
+- Leadership and HR. Contracts, salaries, ID scans, and plans or financials shared outside.
+
+If they work alone or cover several teams, use the ones that fit.
 
 ## What to look for
 1. Logins and secrets. Passwords, shared logins, PINs, 2FA backup codes, API keys, access tokens, client secrets, file transfer logins.
@@ -37,7 +72,7 @@ Find messages and files in the person's own accounts that hold sensitive data an
 - Chat. Search the channels, private channels and DMs they can see for the same words, including their DM with themselves, which often holds saved notes. Also search files for csv and xlsx exports.
 - Email. Search inbox and sent mail for the same words, plus attachments with export, customers or orders in the name. Search attachment names too (in Gmail, with its file name search), for passport, licence (and the US spelling), TFN, tax, payslip, bank, contract and ID, because the email text often doesn't mention what's attached. Single words like login and account number mostly return bills and alerts, so also search phrases that point to a real password, like "temporary password", "your password is", and password or pw followed by a colon, and leave out promotions and newsletters. Flag anything sent outside the company domain that holds customer or staff data, or a login, key or recovery code, including emails to their own personal address.
 - Local files, only with read-only access. List files in those folders with export, orders, customers, subscribers, passport, licence, payslip, password, recovery, backup or key in the name, plus csv and xlsx files, environment variable files and private key files. Report name, folder and date. Open a file only to confirm it holds customer or personal data.
-- Page through results until no new hits come up, or say where you stopped.
+- In the full pass, page through results until no new hits come up, or say where you stopped.
 
 ## Manual checklist
 Things Claude can't check. Give them this list to do themselves.
@@ -51,7 +86,7 @@ Things Claude can't check. Give them this list to do themselves.
 ## Output
 Start with one line saying how many items you found and how many are high risk. Then a table grouped High, Medium, Low.
 
-If you found more than 5 items, offer to create a checklist sheet in their own personal drive space (never a shared drive) so they can work through it. Say that it will list where each item is, and only create it if they say yes. Title it "DELETE AFTER CLEANUP - Sensitive data sweep" plus today's date. Use the same columns plus a Status column (To do / Done), one row per item, with links. Add the manual checklist items as rows too, with Where set to Manual check. The same rules apply as in your reply, so no values and no customer details. Never share it with anyone. Link it once it's made.
+If you found more than 5 items, offer to create a checklist sheet in their own personal drive space (never a shared drive) so they can work through it. Say that it will list where each item is, and only create it if they say yes. Title it "DELETE AFTER CLEANUP - Sensitive data sweep" plus today's date. Use the same columns plus a Status column (To do / Done), one row per item, with links. Add the manual checklist items as rows too, with Where set to Manual check. The same rules apply as in your reply, so no values and no customer details. Never share it with anyone. Build it complete and save it in one go, never row by row. Link it once it's made.
 
 Prompt them to add a row for anything else they know of that the sweep can't see, like logins in a notes app, texts or WhatsApp, personal email, Dropbox or a paper list. They describe it the way you do, e.g. "Dropbox login in Notes app", and never type the password, key or customer details into the sheet. If you found 5 or fewer items, ask whether they'd like a sheet before you finish.
 
@@ -81,6 +116,6 @@ End with
 - one line they can send the security contact with counts only, e.g. "Sweep done. 6 found, 2 high, all cleaned up except 1 flagged to you"
 
 ## Roll up their status
-If the company has a security workbook, offer to set their row in Step 3 of their team's tab. Use In progress now and Done once they say they've finished cleaning up, with the date. Ask before writing. Status and date only. Never counts, findings, file names or links, because the whole company can see the workbook. If they'd rather do it themselves, tell them where the row is.
+If the company has a security workbook, offer to set their row in Step 3 of their team's tab, in the same question as the checklist sheet. Use In progress now if there's something to clean up, or Done if there isn't, with the date. Once they've cleaned up, they can change it to Done themselves or ask you to. Status and date only. Never counts, findings, file names or links, because the whole company can see the workbook. If they'd rather do it themselves, tell them where the row is.
 
 If anything looks like phishing, fraud or a fake version of the company's website, tell them to report it to the security contact straight away.

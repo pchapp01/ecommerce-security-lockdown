@@ -1,6 +1,11 @@
 # Part 1. Set up the security workbook
 
-This part makes two Google Sheets.
+## Pick the size first
+- 1 to 5 people. Make one private sheet, "[Company] security checklist", that only the owner can open. Tabs are Checklist (Action | Who | Status | Date), Systems, Access, Offboarded systems and Fake sites, with the same columns as below. Fill Checklist with the actions from their plan, the default Step 1 actions that apply and one sweep row per person. Leave out department tabs, progress formulas and the two-file split. Wherever these guides say workbook or register, use this sheet. Everyone else tells the owner when they've finished their sweep, and the owner sets the status.
+- 6 people or more. Make the workbook and the register, as below.
+
+## The two files
+For 6 people or more, this part makes two Google Sheets.
 - The security workbook, open to the whole company, where everyone tracks the lockdown.
 - The systems and access register, open only to the security contact, leadership and team leads. It holds who has access to what, who has no 2FA, risk ratings and vendor gaps. In the wrong hands that's a map of the easiest way in, so it stays out of the workbook.
 
@@ -12,20 +17,20 @@ So the cascade is
 - the team's progress on the Start here tab, by formula
 
 ## Before building
-Ask these together, in one message.
+Ask these together, in one message. Leave out anything they've already told you.
 - Which departments the business has (e.g. Ecommerce, Marketing, Customer, Operations, Finance, Leadership) and who leads each one.
-- Who's in each department, so each person gets a sweep status row. Names only.
+- Who's in each department, so each person gets a sweep status row. Names only. If they have a list, they can paste it. If they don't, or there are more than about 50 people, ask for a rough headcount per department instead, leave that many blank rows, and let each lead add their own people. Don't hold the build up for names.
 - Whether they already keep an access register or list of systems. If so, get the link and read it.
 - Whether to trawl for every system the business uses now (Part 2) to fill the register, or start with it empty.
 - Who should be able to open the register. Suggest the security contact, leadership and team leads.
-- Whether they have a security channel. If not, see "Set up a security channel" below.
+- Whether they have a security channel. If not, offer to set one up at the same time (see below).
 
-Then confirm you'll create "[Company] security workbook" and "[Company] systems and access register" in their own Drive. Build them once they say yes. You don't change their sharing. Once they're built, tell them to share the register with the named people only, with General access left on Restricted, and the workbook with the company domain only (in Google Sheets, Share, then General access, then their company), never as "anyone with the link". Set the company's role to Editor, not Viewer, so people can update their own rows, and suggest they protect the Start here tab so nobody overwrites the formulas.
+Then confirm in one message everything you'll make, and how many approval requests to expect. Say you'll create "[Company] security workbook" and "[Company] systems and access register" in their own Drive. Build them after that one yes. You don't change their sharing. Once they're built, tell them to share the register with the named people only, with General access left on Restricted, and the workbook with the company domain only (in Google Sheets, Share, then General access, then their company), never as "anyone with the link". Set the company's role to Editor, not Viewer, so people can update their own rows, and suggest they protect the Start here tab so nobody overwrites the formulas.
 
 ## Set up a security channel
-If they don't have one, suggest it before building the workbook.
+If they don't have one, suggest it alongside the workbook.
 - One open channel everyone in the company joins, e.g. #security or #cybersecurity in Slack, or a Teams channel.
-- Offer to create it if you have a chat tool that can. Ask first. Otherwise give them the steps.
+- Offer to create it if you have a chat tool that can. Otherwise give them the steps.
 - Give them this pinned post to adjust and post themselves.
 
 > This channel is for anything that looks off. Post every suspicious email, text, call, fake website, fake ad or strange login alert, even if you're not sure. Screenshot it, don't click it. If you've already clicked a link or entered details, tell [security contact] straight away and change your password. No blame. Every post helps someone else spot the next one.
@@ -33,10 +38,19 @@ If they don't have one, suggest it before building the workbook.
 ## If they already have a workbook from an earlier version
 Earlier versions kept the Systems, Access and Offboarded systems tabs, and the 2FA and risk columns, in the company-wide workbook. If you see them there, explain why they're better kept apart and offer to copy them into a new register. You don't delete anything. Once they've checked the copy, they delete those tabs and columns themselves. Tell them anyone who can edit the workbook can still see the old tabs in its version history, so the cleanest fix is a new workbook with the statuses copied across, and the old one restricted or deleted.
 
+## Build each file in one go
+Every change you save can mean another approval request, so finish each file before it reaches their drive. Use the first of these you can.
+1. Make the whole spreadsheet file yourself, with every tab, formula, dropdown and colour in it, then save it to their drive as a Google Sheet in one step. That's one request per file.
+2. If you can't make files, create the sheet, then send everything in as few large updates as the spreadsheet tool allows. Add all the tabs in one update, then all the text, formulas, dropdowns and colours together. Aim for 3 requests per file, never one per tab or cell.
+3. If you can't write to their drive at all, give them the finished file to add to it themselves.
+
+If you're making the register and Part 2 is next, do the research first and build the register with the results already in it.
+
 ## Workbook tabs (whole company)
 
 ### 1. Start here
 - Two lines on why the workbook exists and who to ask (the security contact and the security channel).
+- Company basics. Company name, email domain, security contact, security channel, the password manager the team uses, official websites and social accounts, markets, and trade mark owner and registration numbers. Every person's Claude reads these from here, so nobody gets asked twice. Leave out the insurer and policy number, and anything about what isn't in place yet. Those go at the top of the register's Systems tab.
 - What to do
   1. Open your team's tab.
   2. Do the Step 1 actions that are yours. System owners, do your Step 2 checks too.
@@ -57,9 +71,9 @@ Same sections and columns on every tab. Row numbers will differ where teams have
 - Step 2 Systems your team owns. One row per system in the register where this team is the owner. Columns System | Owner | Status | Date. Status is Done once access, connected apps and keys, and 2FA have all been checked. What was found goes in the register, never here. Add 3 blank highlighted rows for systems that aren't listed yet.
 - Step 3 Sensitive data sweep. One row per person, plus 2 blank highlighted rows for new starters, included in the Start here formula. For more rows in any step, insert them above the last blank row so the formula picks them up. Columns Name | Status | Date. People set their own row after running the sweep. Status and date only. No counts and no findings.
 
-Use a dropdown for every Status column (the status key). Colour statuses (Done green, In progress amber, Not started grey) with "text is exactly" rules, not number rules, since a sheet converted from Excel can turn them into number rules that never match. Freeze the title rows.
+Use a dropdown for every Status column (the status key). Colour statuses (Done green, In progress amber, Not started grey) with a formula rule that compares the Status cell with the exact word, not a plain cell value rule, since a sheet converted from Excel can turn those into number rules that never match. Freeze the title rows.
 
-After building, set one status to Done in each of Steps 1, 2 and 3, check the right Start here number changes each time, then set them back. If Step 2 has no systems yet, add a test row and remove it afterwards.
+Check the formulas before you save. Use the same first and last row in both halves of each one. If you can work out formulas in your own copy, set one status to Done in each step there, check the right Start here number changes, then set them back. After saving, read the Start here tab once. Every total should show 0 of the number of rows you put in that step. Fix anything wrong in one change.
 
 Default Step 1 actions on every tab
 | Action | What to do | Who |
@@ -120,7 +134,7 @@ Columns Partner | Data and access it would get | Risk | Conditions | Email statu
 ## After building
 - Give both links and a short list of what's in each.
 - Remind them how to share each one, as above. Suggest they check the register's sharing again whenever a team lead changes.
-- Suggest the lead posts the workbook link, not the register link, in the security channel with one line asking each team to start on their tab.
-- Remind them the workbook only ever holds names, statuses, system names and reported fake sites. Where sensitive data sits goes in neither file.
+- Write the lead one short message to post in the security channel, with the workbook link, not the register link, the finish date and one line asking every team to start on their tab now. Teams work at the same time, not one after another.
+- Remind them the workbook only ever holds the company basics, names, statuses, system names and reported fake sites. Where sensitive data sits goes in neither file.
 - Tell them each person runs the sweep from their own Claude, with this plugin turned on and their own accounts connected. The lead can show anyone who doesn't have it yet. Anyone without it does the manual checklist from the sweep guide, so offer to write that out for the lead to share.
-- If they said yes to the trawl, move on to Part 2.
+- If they said yes to the trawl and it isn't done yet, move on to Part 2.

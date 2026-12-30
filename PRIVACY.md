@@ -1,8 +1,8 @@
 # Privacy policy
 
-Last updated 28 December 2026.
+Last updated 30 December 2026.
 
-This policy covers the ecommerce-security-lockdown plugin for Claude, published by Pete Chappell. The plugin is a set of instructions for Claude. It runs no code of its own and has no servers. The publisher never receives, sees or stores any of your data.
+This policy covers the ecommerce-security-lockdown plugin for Claude, published by Pete Chappell. The plugin is a set of instructions for Claude. It runs no code of its own and has no servers. Pete can't see anything you type, or anything Claude finds, and never receives or stores any of your data.
 
 ## What the plugin reads
 
@@ -18,8 +18,8 @@ The sensitive data sweep looks for passwords, API keys, customer exports, paymen
 
 Only in your own accounts, and only after you say yes.
 
-- The security workbook, a Google Sheet in your own drive for the whole company. It holds staff names, statuses, system names and reported fake sites.
-- The systems and access register, a separate Google Sheet in your own drive for the people you choose. It holds staff names, the systems each person can access, whether 2FA is on, risk ratings and vendor facts. Neither sheet holds passwords, customer details or where sensitive data sits.
+- The security workbook, a Google Sheet in your own drive for the whole company. It holds company basics such as your security contact and official websites, staff names, statuses, system names and reported fake sites.
+- The systems and access register, a separate Google Sheet in your own drive for the people you choose. It holds staff names, the systems each person can access, whether 2FA is on, risk ratings and vendor facts. For a team of up to 5, one private checklist sheet takes the place of both. None of them holds passwords, customer details or where sensitive data sits.
 - A private sweep checklist in the person's own drive. It describes each item and links to where it is, without repeating any password, number or customer detail.
 - Email drafts you have asked for, a security channel if you ask for one, and a weekly scheduled search for fake sites if you ask for one. That search covers the public web only.
 
